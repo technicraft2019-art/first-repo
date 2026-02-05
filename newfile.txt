@@ -1,1 +1,7 @@
 First line changed for git tutorial
+
+
+This is to test commit ammend
+
+
+now i have committed
