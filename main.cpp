@@ -1,3 +1,2 @@
-Does this generate a new staging?
-
+#include "character.h"
 int main () {}
