@@ -1,3 +1,6 @@
 #include "Warrior.h"
 void feature()
-int main () {}
+int main () 
+{
+	// the main feature
+}
